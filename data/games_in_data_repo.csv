@@ -1,22 +1,31 @@
 "game_id","year","week","home","away","season"
 401866472,2026,13,"Akron","Buffalo",2026
+401856757,2026,13,"Alabama","Auburn",2026
 401868354,2026,13,"Alabama State","Tuskegee",2026
+401856873,2026,13,"Arizona","Arizona State",2026
 401856758,2026,13,"Arkansas","LSU",2026
 401869939,2026,13,"Arkansas State","Troy",2026
 401934098,2026,13,"Austin Peay","Illinois State",2026
 401856876,2026,13,"BYU","Cincinnati",2026
 401866474,2026,13,"Ball State","Central Michigan",2026
+401866475,2026,13,"Bowling Green","Massachusetts",2026
+401858315,2026,13,"California","Pittsburgh",2026
 401862842,2026,13,"Charlotte","Navy",2026
 401856764,2026,13,"Clemson","South Carolina",2026
 401856875,2026,13,"Colorado","UCF",2026
+401860926,2026,13,"Colorado State","Boise State",2026
 401871062,2026,13,"Delaware","Jacksonville State",2026
 401862837,2026,13,"East Carolina","Florida Atlantic",2026
 401866470,2026,13,"Eastern Michigan","Kent State",2026
 401871082,2026,13,"Florida International","Sam Houston",2026
 401856759,2026,13,"Florida State","Florida",2026
+401860927,2026,13,"Fresno State","Oregon State",2026
 401856760,2026,13,"Georgia","Georgia Tech",2026
 401869954,2026,13,"Georgia Southern","Louisiana Tech",2026
 401869959,2026,13,"Georgia State","Louisiana",2026
+401864547,2026,13,"Hawai'i","Sacramento State",2026
+401856874,2026,13,"Houston","Baylor",2026
+401858538,2026,13,"Indiana","Purdue",2026
 401858536,2026,13,"Iowa","Nebraska",2026
 401856878,2026,13,"Iowa State","Kansas State",2026
 401869947,2026,13,"James Madison","Coastal Carolina",2026
@@ -29,6 +38,7 @@
 401856763,2026,13,"Missouri","Oklahoma",2026
 401871063,2026,13,"Missouri State","Liberty",2026
 401934095,2026,13,"Monmouth","Harvard",2026
+401934102,2026,13,"Montana","Incarnate Word",2026
 401864546,2026,13,"New Mexico","Air Force",2026
 401858313,2026,13,"North Carolina","NC State",2026
 401934096,2026,13,"North Dakota","Idaho State",2026
@@ -38,8 +48,10 @@
 401858537,2026,13,"Northwestern","Illinois",2026
 401866473,2026,13,"Ohio","Toledo",2026
 401858540,2026,13,"Ohio State","Michigan",2026
+401856877,2026,13,"Oklahoma State","Kansas",2026
 401871103,2026,13,"Old Dominion","Southern Miss",2026
 401856762,2026,13,"Ole Miss","Mississippi State",2026
+401858541,2026,13,"Oregon","Washington",2026
 401862841,2026,13,"Rice","Army",2026
 401858542,2026,13,"Rutgers","Michigan State",2026
 401864549,2026,13,"San José State","North Dakota State",2026
@@ -53,10 +65,14 @@
 401856879,2026,13,"Texas Tech","TCU",2026
 401858543,2026,13,"UCLA","USC",2026
 401871102,2026,13,"UL Monroe","Marshall",2026
+401864548,2026,13,"UNLV","Nevada",2026
 401862840,2026,13,"UTSA","Tulsa",2026
 401856880,2026,13,"Utah","West Virginia",2026
+401860928,2026,13,"Utah State","Texas State",2026
+401856765,2026,13,"Vanderbilt","Tennessee",2026
 401858317,2026,13,"Virginia Tech","Virginia",2026
 401858312,2026,13,"Wake Forest","Duke",2026
+401860929,2026,13,"Washington State","San Diego State",2026
 401934099,2026,13,"Weber State","Western Illinois",2026
 401870804,2026,13,"Western Kentucky","Kennesaw State",2026
 401866471,2026,13,"Western Michigan","Miami (OH)",2026
