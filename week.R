@@ -29,6 +29,19 @@ cfbd_workers <- function(default) {
   if (is.na(n) || n < 1L) default else n
 }
 
+# One week's play-by-play, asked for up to three times ---------------------
+#
+# cfbd_pbp_data() stops when a request times out or CFBD answers plays without
+# drives. The next scheduled run got past it each time, but one bad week out of
+# sixteen had already ended the whole build: runs 49016149141 (2026-12-12),
+# 49680752192 (12-16) and 50792471837 (12-21). Attempts wait 30, then 60 seconds;
+# each failure is printed, and a week that fails three times still stops the build.
+cfbd_pbp_week <- purrr::insistently(
+  cfbfastR::cfbd_pbp_data,
+  rate = purrr::rate_backoff(pause_base = 15, pause_cap = 120, max_times = 3, jitter = FALSE),
+  quiet = FALSE
+)
+
 
 option_list <- list(
   make_option(
@@ -76,7 +89,7 @@ if (interactive()) {
       .x = x,
       .y = y,
       function(.x, .y) {
-        pbp <- cfbfastR::cfbd_pbp_data(
+        pbp <- cfbd_pbp_week(
           year = .x,
           week = .y,
           season_type = "both",
@@ -111,7 +124,7 @@ if (interactive()) {
       .x = x,
       .y = y,
       function(.x, .y) {
-        pbp <- cfbfastR::cfbd_pbp_data(
+        pbp <- cfbd_pbp_week(
           year = .x,
           week = .y,
           season_type = "both",
