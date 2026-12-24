@@ -1021,8 +1021,10 @@ df_game_ids <- dplyr::bind_rows(
   dplyr::arrange(-year, -week, home, away, game_id)
 df_game_ids <- df_game_ids %>% dplyr::mutate(season = .data$year)
 df_year_players_pos <- df_year_players_pos %>%
+  # id_play stays the text cfbd_pbp_data() returns: CFBD's 18-digit ids (every
+  # season to mid 2025) do not fit a double, so different plays shared one id.
   dplyr::mutate_at(
-    c("id_play", "half", "down_end", "ppa", "id_drive"),
+    c("half", "down_end", "ppa", "id_drive"),
     as.numeric
   ) %>%
   cfbfastR:::make_cfbfastR_data(
