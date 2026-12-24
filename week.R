@@ -383,6 +383,11 @@ if (file.exists(glue::glue(
 }
 
 
+# A transfer is on two teams' rosters. Matched twice, each of his plays came out as two
+# identical rows (4,810 of them in 2021).
+df_team_rosters <- df_team_rosters %>%
+  dplyr::distinct(season, athlete_id, .keep_all = TRUE)
+
 df_year_players_pos <- df_year_players %>%
   dplyr::left_join(
     df_team_rosters %>%
