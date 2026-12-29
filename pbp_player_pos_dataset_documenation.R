@@ -6,7 +6,7 @@
 #' \describe{
 #'   \item{\code{year}}{integer.}
 #'   \item{\code{week}}{integer.}
-#'   \item{\code{id_play}}{double.}
+#'   \item{\code{id_play}}{character (double in files not yet rebuilt).}
 #'   \item{\code{game_id}}{integer.}
 #'   \item{\code{pos_team}}{character.}
 #'   \item{\code{def_pos_team}}{character.}
