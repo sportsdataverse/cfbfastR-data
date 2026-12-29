@@ -5114,6 +5114,7 @@
 401540429,2023,12,"Bryant","Southeast Missouri State",2023
 401540520,2023,12,"Butler","Drake",2023
 401540234,2023,12,"Cal Poly","Weber State",2023
+401540011,2023,12,"Central Connecticut","Saint Francis",2023
 401540011,2023,12,"Central Connecticut","St Francis (PA)",2023
 401540011,2023,12,"Central Connecticut","St. Francis (PA)",2023
 401531409,2023,12,"Charlotte","Rice",2023
@@ -5218,6 +5219,7 @@
 401540624,2023,12,"VMI","Western Carolina",2023
 401525555,2023,12,"Virginia","Duke",2023
 401525559,2023,12,"Virginia Tech","NC State",2023
+401540046,2023,12,"Wagner","Post",2023
 401540046,2023,12,"Wagner","Post University",2023
 401524057,2023,12,"Washington State","Colorado",2023
 401525899,2023,12,"West Virginia","Cincinnati",2023
@@ -5453,6 +5455,7 @@
 401520375,2023,10,"Rutgers","Ohio State",2023
 401540395,2023,10,"SE Louisiana","McNeese",2023
 401540009,2023,10,"Sacred Heart","Central Connecticut",2023
+401540024,2023,10,"Saint Francis","Long Island University",2023
 401525451,2023,10,"Sam Houston","Kennesaw State",2023
 401525451,2023,10,"Sam Houston State","Kennesaw State",2023
 401532612,2023,10,"San Diego State","Utah State",2023
@@ -5580,6 +5583,7 @@
 401531342,2023,9,"SMU","Tulsa",2023
 401540255,2023,9,"Sacramento State","Idaho State",2023
 401540016,2023,9,"Sacred Heart","Duquesne",2023
+401540037,2023,9,"Saint Francis","Merrimack",2023
 401520348,2023,9,"Sam Houston","UTEP",2023
 401520348,2023,9,"Sam Houston State","UTEP",2023
 401540620,2023,9,"Samford","The Citadel",2023
@@ -5636,6 +5640,7 @@
 401540402,2023,8,"Davidson","Valparaiso",2023
 401540511,2023,8,"Dayton","Butler",2023
 401539974,2023,8,"Delaware State","South Carolina State",2023
+401540015,2023,8,"Duquesne","Saint Francis",2023
 401540015,2023,8,"Duquesne","St Francis (PA)",2023
 401540015,2023,8,"Duquesne","St. Francis (PA)",2023
 401531406,2023,8,"East Carolina","Charlotte",2023
@@ -5816,6 +5821,7 @@
 401520323,2023,7,"Purdue","Ohio State",2023
 401520324,2023,7,"Rutgers","Michigan State",2023
 401540378,2023,7,"SE Louisiana","Lamar",2023
+401540036,2023,7,"Saint Francis","Wagner",2023
 401540601,2023,7,"Samford","Furman",2023
 401520325,2023,7,"South Carolina","Florida",2023
 401540442,2023,7,"South Dakota","Youngstown State",2023
@@ -6059,6 +6065,7 @@
 401524024,2023,5,"Stanford","Oregon",2023
 401540438,2023,5,"Stephen F. Austin","East Texas A&M",2023
 401540438,2023,5,"Stephen F. Austin","Texas A&M-Commerce",2023
+401540035,2023,5,"Stonehill","Saint Francis",2023
 401540035,2023,5,"Stonehill","St Francis (PA)",2023
 401540035,2023,5,"Stonehill","St. Francis (PA)",2023
 401525514,2023,5,"Syracuse","Clemson",2023
@@ -6126,6 +6133,7 @@
 401540245,2023,4,"Idaho","Sacramento State",2023
 401520255,2023,4,"Illinois","Florida Atlantic",2023
 401540102,2023,4,"Illinois State","Lindenwood",2023
+401544201,2023,4,"Incarnate Word","North American",2023
 401544201,2023,4,"Incarnate Word","North American University",2023
 401520256,2023,4,"Indiana","Akron",2023
 401525846,2023,4,"Iowa State","Oklahoma State",2023
@@ -6165,6 +6173,7 @@
 401540499,2023,4,"Robert Morris","Virginia Lynchburg",2023
 401540499,2023,4,"Robert Morris","Virginia University Of Lynchburg",2023
 401540356,2023,4,"SE Louisiana","Houston Christian",2023
+401540029,2023,4,"Saint Francis","Sacred Heart",2023
 401540583,2023,4,"Samford","Chattanooga",2023
 401540467,2023,4,"San Diego","Dayton",2023
 401532583,2023,4,"San Diego State","Boise State",2023
@@ -6244,6 +6253,7 @@
 401549200,2023,3,"Colgate","Pennsylvania",2023
 401524007,2023,3,"Colorado","Colorado State",2023
 401520246,2023,3,"Connecticut","Florida International",2023
+401540034,2023,3,"Delaware","Saint Francis",2023
 401540034,2023,3,"Delaware","St Francis (PA)",2023
 401540034,2023,3,"Delaware","St. Francis (PA)",2023
 401520223,2023,3,"Duke","Northwestern",2023
@@ -6302,6 +6312,7 @@
 401520241,2023,3,"Ole Miss","Georgia Tech",2023
 401524008,2023,3,"Oregon","Hawai'i",2023
 401524009,2023,3,"Oregon State","San Diego State",2023
+401540283,2023,3,"Portland State","North American",2023
 401540283,2023,3,"Portland State","North American University",2023
 401520242,2023,3,"Purdue","Syracuse",2023
 401531441,2023,3,"Rice","Texas Southern",2023
@@ -6433,9 +6444,11 @@
 401520209,2023,2,"Penn State","Delaware",2023
 401525496,2023,2,"Pittsburgh","Cincinnati",2023
 401540167,2023,2,"Prairie View","Abilene Christian",2023
+401540553,2023,2,"Presbyterian","Virginia Lynchburg",2023
 401540553,2023,2,"Presbyterian","Virginia University Of Lynchburg",2023
 401540553,2023,2,"Presbyterian College","Virginia Lynchburg",2023
 401525831,2023,2,"Rice","Houston",2023
+401540033,2023,2,"Robert Morris","Saint Francis",2023
 401540033,2023,2,"Robert Morris","St Francis (PA)",2023
 401540033,2023,2,"Robert Morris","St. Francis (PA)",2023
 401520210,2023,2,"Rutgers","Temple",2023
@@ -6510,6 +6523,7 @@
 401525818,2023,1,"Cincinnati","Eastern Kentucky",2023
 401618100,2023,1,"Colorado Mines","Harding",2023
 401618100,2023,1,"Colorado School Of Mines","Harding University",2023
+401618100,2023,1,"Colorado School of Mines","Harding",2023
 401523990,2023,1,"Colorado State","Washington State",2023
 401520174,2023,1,"Connecticut","NC State",2023
 401525468,2023,1,"Duke","Clemson",2023
@@ -6598,6 +6612,7 @@
 401539993,2023,1,"North Carolina Central","Winston-Salem",2023
 401618101,2023,1,"North Central","SUNY Cortland",2023
 401618101,2023,1,"North Central College","Cortland",2023
+401618101,2023,1,"North Central College","SUNY Cortland",2023
 401540369,2023,1,"North Dakota","Drake",2023
 401540235,2023,1,"North Dakota State","Eastern Washington",2023
 401523991,2023,1,"North Texas","California",2023
@@ -6680,6 +6695,7 @@
 401551788,2023,1,"Washington","Texas",2023
 401551761,2023,1,"West Virginia","North Carolina",2023
 401520181,2023,1,"Western Kentucky","South Florida",2023
+401532393,2023,1,"Western Michigan","Saint Francis",2023
 401532393,2023,1,"Western Michigan","St Francis (PA)",2023
 401532393,2023,1,"Western Michigan","St. Francis (PA)",2023
 401520180,2023,1,"Wisconsin","Buffalo",2023
