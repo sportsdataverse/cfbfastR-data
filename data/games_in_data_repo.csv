@@ -1858,6 +1858,7 @@
 401767215,2025,13,"Southeast Missouri State","Lindenwood",2025
 401754599,2025,13,"Stanford","California",2025
 401767647,2025,13,"Stetson","San Diego",2025
+401767770,2025,13,"Stonehill","Saint Francis",2025
 401767770,2025,13,"Stonehill","St. Francis (PA)",2025
 401767139,2025,13,"Stony Brook","Bryant",2025
 401767276,2025,13,"Tarleton State","Austin Peay",2025
@@ -1974,6 +1975,7 @@
 401767740,2025,12,"Richmond","Lafayette",2025
 401767096,2025,12,"Sacramento State","Idaho",2025
 401767663,2025,12,"Sacred Heart","Merrimack",2025
+401767760,2025,12,"Saint Francis","Long Island University",2025
 401757300,2025,12,"Sam Houston","Delaware",2025
 401767600,2025,12,"San Diego","Butler",2025
 401760410,2025,12,"San Diego State","Boise State",2025
@@ -2097,7 +2099,9 @@
 401762502,2025,11,"Rice","UAB",2025
 401767766,2025,11,"Robert Morris","Wagner",2025
 401752894,2025,11,"Rutgers","Maryland",2025
+401767662,2025,11,"Sacred Heart","Virginia Lynchburg",2025
 401767662,2025,11,"Sacred Heart","Virginia University Of Lynchburg",2025
+401767769,2025,11,"Saint Francis","Mercyhurst",2025
 401767562,2025,11,"Samford","East Tennessee State",2025
 401760406,2025,11,"San José State","Air Force",2025
 401767396,2025,11,"South Carolina State","Howard",2025
@@ -2199,6 +2203,7 @@
 401767464,2025,10,"SE Louisiana","East Texas A&M",2025
 401754581,2025,10,"SMU","Miami",2025
 401767661,2025,10,"Sacred Heart","New Haven",2025
+401767768,2025,10,"Saint Francis","Wagner",2025
 401767618,2025,10,"San Diego","Dayton",2025
 401760405,2025,10,"San Diego State","Wyoming",2025
 401760403,2025,10,"San José State","Hawai'i",2025
@@ -2318,6 +2323,7 @@
 401767035,2025,9,"Rhode Island","Bryant",2025
 401757172,2025,9,"Rice","UConn",2025
 401767101,2025,9,"Sacramento State","Montana",2025
+401767764,2025,9,"Saint Francis","Robert Morris",2025
 401767533,2025,9,"Samford","Chattanooga",2025
 401752751,2025,9,"South Carolina","Alabama",2025
 401767441,2025,9,"South Dakota","Illinois State",2025
@@ -2480,6 +2486,7 @@
 401767699,2025,7,"Dartmouth","Yale",2025
 401767605,2025,7,"Davidson","St. Thomas (MN)",2025
 401767344,2025,7,"Delaware State","Southern Connecticut State",2025
+401767752,2025,7,"Duquesne","Saint Francis",2025
 401767752,2025,7,"Duquesne","St. Francis (PA)",2025
 401767560,2025,7,"East Tennessee State","VMI",2025
 401767461,2025,7,"East Texas A&M","Lamar",2025
@@ -2517,10 +2524,12 @@
 401752734,2025,7,"Missouri","Alabama",2025
 401767079,2025,7,"Montana","Cal Poly",2025
 401767084,2025,7,"Montana State","Idaho State",2025
+401767400,2025,7,"Morgan State","Virginia Lynchburg",2025
 401767400,2025,7,"Morgan State","Virginia University Of Lynchburg",2025
 401767439,2025,7,"Murray State","Illinois State",2025
 401760390,2025,7,"Nevada","San Diego State",2025
 401779512,2025,7,"New Haven","Western Connecticut St",2025
+401779512,2025,7,"New Haven","Western Connecticut State",2025
 401767287,2025,7,"North Alabama","Central Arkansas",2025
 401767274,2025,7,"North Carolina A&T","South Carolina State",2025
 401767504,2025,7,"North Dakota","Youngstown State",2025
@@ -2652,6 +2661,7 @@
 401760382,2025,6,"San Diego State","Colorado State",2025
 401760384,2025,6,"San José State","New Mexico",2025
 401767436,2025,6,"South Carolina State","Savannah St",2025
+401767436,2025,6,"South Carolina State","Savannah State",2025
 401767496,2025,6,"South Dakota","Murray State",2025
 401762475,2025,6,"South Florida","Charlotte",2025
 401767447,2025,6,"Southern Illinois","Indiana State",2025
@@ -2686,6 +2696,7 @@
 401760379,2025,5,"Boise State","App State",2025
 401754544,2025,5,"Boston College","California",2025
 401767032,2025,5,"Bryant","Towson",2025
+401767665,2025,5,"Bucknell","Saint Francis",2025
 401767665,2025,5,"Bucknell","St. Francis (PA)",2025
 401757170,2025,5,"Buffalo","UConn",2025
 401767594,2025,5,"Butler","Marist",2025
@@ -2730,6 +2741,7 @@
 401757273,2025,5,"Missouri State","Western Kentucky",2025
 401767091,2025,5,"Montana","Idaho",2025
 401767062,2025,5,"Montana State","Eastern Washington",2025
+401767398,2025,5,"Morgan State","Miles",2025
 401767398,2025,5,"Morgan State","Miles College",2025
 401754548,2025,5,"NC State","Virginia Tech",2025
 401762473,2025,5,"Navy","Rice",2025
@@ -2802,6 +2814,7 @@
 401756897,2025,4,"Colorado","Wyoming",2025
 401760373,2025,4,"Colorado State","UTSA",2025
 401767267,2025,4,"Dartmouth","New Hampshire",2025
+401767603,2025,4,"Davidson","Greensboro",2025
 401767603,2025,4,"Davidson","Greensboro College",2025
 401754538,2025,4,"Duke","NC State",2025
 401756898,2025,4,"East Carolina","BYU",2025
@@ -2840,6 +2853,7 @@
 401767099,2025,4,"Montana","Indiana State",2025
 401767107,2025,4,"Montana State","Mercyhurst",2025
 401767635,2025,4,"Morehead State","Kentucky Christian",2025
+401774013,2025,4,"Morgan State","Central State",2025
 401774013,2025,4,"Morgan State","Central State (OH)",2025
 401752846,2025,4,"Nebraska","Michigan",2025
 401773491,2025,4,"New Haven","Saginaw Valley State",2025
@@ -2861,6 +2875,7 @@
 401767613,2025,4,"Robert Morris","Dayton",2025
 401752844,2025,4,"Rutgers","Iowa",2025
 401767132,2025,4,"Sacramento State","Central Arkansas",2025
+401767342,2025,4,"Saint Francis","Delaware State",2025
 401754540,2025,4,"San Diego State","California",2025
 401760375,2025,4,"San José State","Idaho",2025
 401761611,2025,4,"South Alabama","Coastal Carolina",2025
@@ -2901,6 +2916,7 @@
 401752845,2025,4,"Wisconsin","Maryland",2025
 401767726,2025,4,"Yale","Holy Cross",2025
 401752696,2025,3,"Alabama","Wisconsin",2025
+401767360,2025,3,"Alabama State","Miles",2025
 401767360,2025,3,"Alabama State","Miles College",2025
 401756888,2025,3,"Arizona","Kansas State",2025
 401756889,2025,3,"Arizona State","Texas State",2025
@@ -2917,6 +2933,7 @@
 401752840,2025,3,"California","Minnesota",2025
 401767141,2025,3,"Campbell","Furman",2025
 401767305,2025,3,"Central Arkansas","Tarleton State",2025
+401767742,2025,3,"Central Connecticut","Saint Francis",2025
 401767742,2025,3,"Central Connecticut","St. Francis (PA)",2025
 401767161,2025,3,"Charleston Southern","Lindenwood",2025
 401762464,2025,3,"Charlotte","Monmouth",2025
@@ -2935,10 +2952,12 @@
 401761605,2025,3,"Georgia State","Murray State",2025
 401754623,2025,3,"Georgia Tech","Clemson",2025
 401767395,2025,3,"Grambling","Kentucky State",2025
+401769892,2025,3,"Hanover","Butler",2025
 401769892,2025,3,"Hanover College","Butler",2025
 401760370,2025,3,"Hawai'i","Portland State",2025
 401767318,2025,3,"Holy Cross","Rhode Island",2025
 401756893,2025,3,"Houston","Colorado",2025
+401767351,2025,3,"Howard","Morehouse",2025
 401767351,2025,3,"Howard","Morehouse College",2025
 401767090,2025,3,"Idaho","Utah Tech",2025
 401752829,2025,3,"Illinois","Western Michigan",2025
@@ -2979,6 +2998,7 @@
 401752700,2025,3,"Ole Miss","Arkansas",2025
 401752835,2025,3,"Penn State","Villanova",2025
 401767639,2025,3,"Presbyterian","ERSKINE",2025
+401767639,2025,3,"Presbyterian","Erskine",2025
 401752832,2025,3,"Purdue","USC",2025
 401762466,2025,3,"Rice","Prairie View A&M",2025
 401767762,2025,3,"Robert Morris","West Liberty",2025
@@ -3010,6 +3030,7 @@
 401783278,2025,3,"UAlbany","New Haven",2025
 401752837,2025,3,"UCLA","New Mexico",2025
 401767235,2025,3,"UT Martin","Southern Illinois",2025
+401767527,2025,3,"UT Rio Grande Valley","Langston",2025
 401767527,2025,3,"UT Rio Grande Valley","Langston University",2025
 401762467,2025,3,"UTSA","Incarnate Word",2025
 401760368,2025,3,"Utah State","Air Force",2025
@@ -3029,6 +3050,7 @@
 401752683,2025,2,"Auburn","Ball State",2025
 401754526,2025,2,"BYU","Stanford",2025
 401760363,2025,2,"Boise State","Eastern Washington",2025
+401762794,2025,2,"Buffalo","Saint Francis",2025
 401762794,2025,2,"Buffalo","St. Francis (PA)",2025
 401754530,2025,2,"California","Texas Southern",2025
 401767379,2025,2,"Central Arkansas","Arkansas-Pine Bluff",2025
@@ -3039,6 +3061,7 @@
 401761597,2025,2,"Coastal Carolina","Charleston Southern",2025
 401756881,2025,2,"Colorado","Delaware",2025
 401760364,2025,2,"Colorado State","Northern Colorado",2025
+401767612,2025,2,"Dayton","Thomas More",2025
 401767612,2025,2,"Dayton","Thomas More College",2025
 401767332,2025,2,"Delaware State","UAlbany",2025
 401752825,2025,2,"Duke","Illinois",2025
@@ -3089,6 +3112,7 @@
 401757229,2025,2,"New Mexico State","Tulsa",2025
 401769868,2025,2,"Nicholls","West Georgia",2025
 401767404,2025,2,"Norfolk State","Virginia St",2025
+401767404,2025,2,"Norfolk State","Virginia State",2025
 401767127,2025,2,"North Dakota","Portland State",2025
 401767112,2025,2,"Northern Arizona","Utah Tech",2025
 401752817,2025,2,"Northwestern","Western Illinois",2025
@@ -3110,6 +3134,7 @@
 401767216,2025,2,"Southeast Missouri State","North Alabama",2025
 401767359,2025,2,"Southern","Alabama State",2025
 401761602,2025,2,"Southern Miss","Jackson State",2025
+401767652,2025,2,"Stetson","Warner",2025
 401767652,2025,2,"Stetson","Warner University",2025
 401767771,2025,2,"Stonehill","Lafayette",2025
 401767317,2025,2,"Stony Brook","Rhode Island",2025
@@ -3164,6 +3189,7 @@
 401767602,2025,1,"Davidson","Georgetown",2025
 401757219,2025,1,"Delaware","Delaware State",2025
 401778305,2025,1,"Delaware","Louisiana",2025
+401767620,2025,1,"Drake","Upper Iowa",2025
 401767620,2025,1,"Drake","Upper Iowa University",2025
 401778329,2025,1,"Duke","Arizona State",2025
 401754517,2025,1,"Duke","Elon",2025
@@ -3179,11 +3205,13 @@
 401767339,2025,1,"Furman","William & Mary",2025
 401752669,2025,1,"Georgia","Marshall",2025
 401769073,2025,1,"Georgia","Ole Miss",2025
+401788977,2025,1,"Grambling","Langston",2025
 401788977,2025,1,"Grambling","Langston University",2025
 401778312,2025,1,"Hawai'i","California",2025
 401754516,2025,1,"Hawai'i","Stanford",2025
 401778323,2025,1,"Houston","LSU",2025
 401756852,2025,1,"Houston","Stephen F. Austin",2025
+401767468,2025,1,"Houston Christian","Arkansas Baptist",2025
 401767468,2025,1,"Houston Christian","Little Rock",2025
 401778326,2025,1,"Illinois","Tennessee",2025
 401752795,2025,1,"Illinois","Western Illinois",2025
@@ -3214,6 +3242,7 @@
 401779329,2025,1,"Marist","New Haven",2025
 401752797,2025,1,"Maryland","Florida Atlantic",2025
 401762456,2025,1,"Massachusetts","Temple",2025
+401767490,2025,1,"McNeese","Louisiana Christian",2025
 401767490,2025,1,"McNeese","Louisiana College",2025
 401762433,2025,1,"Memphis","Chattanooga",2025
 401767572,2025,1,"Mercer","Presbyterian",2025
@@ -3222,6 +3251,7 @@
 401752802,2025,1,"Michigan State","Western Michigan",2025
 401757222,2025,1,"Middle Tennessee","Austin Peay",2025
 401752793,2025,1,"Minnesota","Buffalo",2025
+401778314,2025,1,"Minnesota","New Mexico",2025
 401778334,2025,1,"Mississippi State","Wake Forest",2025
 401767425,2025,1,"Mississippi Valley State","Southern",2025
 401752674,2025,1,"Missouri","Central Arkansas",2025
@@ -3239,6 +3269,7 @@
 401767265,2025,1,"North Carolina Central","New Hampshire",2025
 401762435,2025,1,"North Texas","Lamar",2025
 401767119,2025,1,"Northern Colorado","Chadron St",2025
+401767119,2025,1,"Northern Colorado","Chadron State",2025
 401762793,2025,1,"Northern Illinois","Holy Cross",2025
 401767536,2025,1,"Northern Iowa","Butler",2025
 401778313,2025,1,"Northwestern","Central Michigan",2025
@@ -3278,6 +3309,7 @@
 401762522,2025,1,"South Florida","Boise State",2025
 401778304,2025,1,"South Florida","Old Dominion",2025
 401767410,2025,1,"Southern","North Carolina Central",2025
+401767547,2025,1,"Southern Illinois","Thomas More",2025
 401767547,2025,1,"Southern Illinois","Thomas More College",2025
 401752673,2025,1,"Southern Miss","Mississippi State",2025
 401778310,2025,1,"Southern Miss","Western Kentucky",2025
@@ -3304,6 +3336,7 @@
 401756848,2025,1,"UCF","Jacksonville State",2025
 401752800,2025,1,"UCLA","Utah",2025
 401757167,2025,1,"UConn","Central Connecticut",2025
+401761588,2025,1,"UL Monroe","Saint Francis",2025
 401761588,2025,1,"UL Monroe","St. Francis (PA)",2025
 401760371,2025,1,"UNLV","Idaho State",2025
 401752798,2025,1,"USC","Missouri State",2025
@@ -3313,6 +3346,7 @@
 401757225,2025,1,"Utah State","UTEP",2025
 401778308,2025,1,"Utah State","Washington State",2025
 401767156,2025,1,"Utah Tech","UC Davis",2025
+401767655,2025,1,"Valparaiso","Virginia Lynchburg",2025
 401767655,2025,1,"Valparaiso","Virginia University Of Lynchburg",2025
 401752679,2025,1,"Vanderbilt","Charleston Southern",2025
 401778328,2025,1,"Vanderbilt","Iowa",2025
