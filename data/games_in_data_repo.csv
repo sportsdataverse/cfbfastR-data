@@ -7001,6 +7001,7 @@
 401418601,2022,11,"Pennsylvania","Harvard",2022
 401425458,2022,11,"Portland State","Sacramento State",2022
 401462531,2022,11,"SE Louisiana","Northwestern State",2022
+401423431,2022,11,"Saint Francis","Duquesne",2022
 401418790,2022,11,"Sam Houston","Abilene Christian",2022
 401418790,2022,11,"Sam Houston State","Abilene Christian",2022
 401421101,2022,11,"San Diego","Davidson",2022
@@ -7076,6 +7077,7 @@
 401424400,2022,10,"Elon","UAlbany",2022
 401423951,2022,10,"Florida A&M","Southern",2022
 401415253,2022,10,"Fresno State","Hawai'i",2022
+401423430,2022,10,"Georgetown","Saint Francis",2022
 401423430,2022,10,"Georgetown","St Francis (PA)",2022
 401423430,2022,10,"Georgetown","St. Francis (PA)",2022
 401403933,2022,10,"Georgia","Tennessee",2022
@@ -7362,6 +7364,7 @@
 401405121,2022,8,"Rutgers","Indiana",2022
 401415641,2022,8,"SMU","Cincinnati",2022
 401413337,2022,8,"Sacramento State","Montana",2022
+401441291,2022,8,"Saint Francis","Stonehill",2022
 401426354,2022,8,"South Alabama","Troy",2022
 401403925,2022,8,"South Carolina","Texas A&M",2022
 401420830,2022,8,"South Dakota","Southern Illinois",2022
@@ -7442,6 +7445,7 @@
 401418647,2022,7,"Kennesaw State","Central Arkansas",2022
 401403919,2022,7,"Kentucky","Mississippi State",2022
 401404162,2022,7,"Liberty","Gardner-Webb",2022
+401423428,2022,7,"Long Island University","Saint Francis",2022
 401423428,2022,7,"Long Island University","St Francis (PA)",2022
 401423428,2022,7,"Long Island University","St. Francis (PA)",2022
 401424407,2022,7,"Maine","Monmouth",2022
@@ -7758,6 +7762,7 @@
 401424426,2022,4,"Delaware","Hampton",2022
 401423153,2022,4,"Drake","Marist",2022
 401415624,2022,4,"East Carolina","Navy",2022
+401431900,2022,4,"East Texas A&M","North American",2022
 401431900,2022,4,"East Texas A&M","North American University",2022
 401416604,2022,4,"Eastern Michigan","Buffalo",2022
 401413237,2022,4,"Eastern Washington","Montana State",2022
@@ -7961,6 +7966,7 @@
 401403993,2022,3,"Utah","San Diego State",2022
 401411113,2022,3,"Virginia","Old Dominion",2022
 401411114,2022,3,"Virginia Tech","Wofford",2022
+401423426,2022,3,"Wagner","Saint Francis",2022
 401423426,2022,3,"Wagner","St Francis (PA)",2022
 401423426,2022,3,"Wagner","St. Francis (PA)",2022
 401404159,2022,3,"Wake Forest","Liberty",2022
@@ -7977,6 +7983,7 @@
 401424418,2022,2,"Albany","New Hampshire",2022
 401403875,2022,2,"Arizona","Mississippi State",2022
 401403869,2022,2,"Arkansas","South Carolina",2022
+401444874,2022,2,"Arkansas-Pine Bluff","North American",2022
 401444874,2022,2,"Arkansas-Pine Bluff","North American University",2022
 401426553,2022,2,"Army","UT San Antonio",2022
 401426553,2022,2,"Army","UTSA",2022
@@ -7999,6 +8006,7 @@
 401426332,2022,2,"Coastal Carolina","Gardner-Webb",2022
 401426548,2022,2,"Colorado State","Middle Tennessee",2022
 401404148,2022,2,"Connecticut","Syracuse",2022
+401423144,2022,2,"Davidson","Barton",2022
 401423144,2022,2,"Davidson","Barton College",2022
 401423144,2022,2,"Davidson","Wilson",2022
 401424419,2022,2,"Delaware","Delaware State",2022
@@ -8006,6 +8014,7 @@
 401415024,2022,2,"East Carolina","Old Dominion",2022
 401421128,2022,2,"Eastern Illinois","Chattanooga",2022
 401403871,2022,2,"Florida","Kentucky",2022
+401424948,2022,2,"Florida A&M","Albany State",2022
 401424948,2022,2,"Florida A&M","Albany State (GA)",2022
 401424948,2022,2,"Florida A&M","Albany State GA",2022
 401426546,2022,2,"Florida Atlantic","SE Louisiana",2022
@@ -8048,6 +8057,7 @@
 401418777,2022,2,"North Alabama","UVA Wise",2022
 401418777,2022,2,"North Alabama","UVA-Wise",2022
 401420798,2022,2,"North Carolina Central","Winston-Salem",2022
+401420798,2022,2,"North Carolina Central","Winston-Salem State",2022
 401420815,2022,2,"North Dakota","Northern Iowa",2022
 401420837,2022,2,"North Dakota State","North Carolina A&T",2022
 401426549,2022,2,"North Texas","Texas Southern",2022
@@ -8061,10 +8071,12 @@
 401403978,2022,2,"Oregon","Eastern Washington",2022
 401405080,2022,2,"Penn State","Ohio",2022
 401403877,2022,2,"Pittsburgh","Tennessee",2022
+401431405,2022,2,"Presbyterian","Virginia Lynchburg",2022
 401431405,2022,2,"Presbyterian","Virginia University Of Lynchburg",2022
 401431405,2022,2,"Presbyterian College","Virginia Lynchburg",2022
 401405074,2022,2,"Purdue","Indiana State",2022
 401426550,2022,2,"Rice","McNeese",2022
+401423425,2022,2,"Richmond","Saint Francis",2022
 401423425,2022,2,"Richmond","St Francis (PA)",2022
 401423425,2022,2,"Richmond","St. Francis (PA)",2022
 401405081,2022,2,"Rutgers","Wagner",2022
@@ -8077,6 +8089,7 @@
 401425451,2022,2,"Southern Illinois","Southeast Missouri State",2022
 401428484,2022,2,"St. Thomas (MN)","Michigan Tech",2022
 401403980,2022,2,"Stanford","USC",2022
+401423412,2022,2,"Stetson","Louisiana Christian",2022
 401423412,2022,2,"Stetson","Louisiana College",2022
 401404067,2022,2,"TCU","Tarleton State",2022
 401415614,2022,2,"Temple","Lafayette",2022
@@ -8112,6 +8125,7 @@
 401418782,2022,1,"Abilene Christian","Lamar",2022
 401442040,2022,1,"Air Force","Baylor",2022
 401415209,2022,1,"Air Force","Northern Iowa",2022
+401416568,2022,1,"Akron","Saint Francis",2022
 401416568,2022,1,"Akron","St Francis (PA)",2022
 401416568,2022,1,"Akron","St. Francis (PA)",2022
 401403854,2022,1,"Alabama","Utah State",2022
@@ -8157,6 +8171,7 @@
 401413236,2022,1,"Eastern Washington","Tennessee State",2022
 401508870,2022,1,"Ferris State","Colorado Mines",2022
 401508870,2022,1,"Ferris State","Colorado School Of Mines",2022
+401508870,2022,1,"Ferris State","Colorado School of Mines",2022
 401403857,2022,1,"Florida","Utah",2022
 401426530,2022,1,"Florida Atlantic","Charlotte",2022
 401426533,2022,1,"Florida International","Bryant",2022
@@ -8222,6 +8237,7 @@
 401441996,2022,1,"North Carolina Central","Jackson State",2022
 401420797,2022,1,"North Carolina Central","North Carolina A&T",2022
 401508871,2022,1,"North Central","Mount Union",2022
+401508871,2022,1,"North Central College","Mount Union",2022
 401508871,2022,1,"North Central College","University of Mount Union",2022
 401420836,2022,1,"North Dakota State","Drake",2022
 401508850,2022,1,"North Dakota State","Incarnate Word",2022
