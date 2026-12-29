@@ -3481,6 +3481,7 @@
 401628556,2024,13,"Maryland","Iowa",2024
 401634042,2024,13,"McNeese","Lamar",2024
 401634151,2024,13,"Mercer","Furman",2024
+401654635,2024,13,"Mercyhurst","Saint Francis",2024
 401654635,2024,13,"Mercyhurst","St. Francis (PA)",2024
 401635618,2024,13,"Miami","Wake Forest",2024
 401644690,2024,13,"Miami (OH)","Northern Illinois",2024
@@ -3851,6 +3852,7 @@
 401654609,2024,10,"Robert Morris","Merrimack",2024
 401635627,2024,10,"SMU","Pittsburgh",2024
 401634114,2024,10,"Sacramento State","Portland State",2024
+401654648,2024,10,"Saint Francis","Stonehill",2024
 401641012,2024,10,"Sam Houston","Louisiana Tech",2024
 401634155,2024,10,"Samford","Wofford",2024
 401638683,2024,10,"San Diego","Davidson",2024
@@ -3956,6 +3958,7 @@
 401654570,2024,9,"Prairie View A&M","East Texas A&M",2024
 401654570,2024,9,"Prairie View A&M","Texas A&M-Commerce",2024
 401628666,2024,9,"Rhode Island","Maine",2024
+401654608,2024,9,"Robert Morris","Saint Francis",2024
 401654608,2024,9,"Robert Morris","St. Francis (PA)",2024
 401634032,2024,9,"SE Louisiana","Incarnate Word",2024
 401656951,2024,9,"Sacred Heart","Mercyhurst",2024
@@ -4097,6 +4100,7 @@
 401638677,2024,8,"Valparaiso","St. Thomas (MN)",2024
 401628399,2024,8,"Vanderbilt","Ball State",2024
 401634768,2024,8,"Virginia Tech","Boston College",2024
+401654647,2024,8,"Wagner","Saint Francis",2024
 401654647,2024,8,"Wagner","St. Francis (PA)",2024
 401643736,2024,8,"Washington State","Hawai'i",2024
 401632118,2024,8,"West Georgia","Shorter",2024
@@ -4167,6 +4171,7 @@
 401643727,2024,7,"New Mexico","Air Force",2024
 401632113,2024,7,"North Alabama","Abilene Christian",2024
 401635577,2024,7,"North Carolina","Georgia Tech",2024
+401654555,2024,7,"North Carolina Central","Virginia Lynchburg",2024
 401654555,2024,7,"North Carolina Central","Virginia University Of Lynchburg",2024
 401634030,2024,7,"Northwestern State","East Texas A&M",2024
 401634030,2024,7,"Northwestern State","Texas A&M-Commerce",2024
@@ -4180,6 +4185,7 @@
 401654499,2024,7,"Robert Morris","Delaware State",2024
 401628517,2024,7,"Rutgers","Wisconsin",2024
 401634057,2024,7,"Sacramento State","Eastern Washington",2024
+401654590,2024,7,"Saint Francis","Duquesne",2024
 401654564,2024,7,"South Dakota","Northern Iowa",2024
 401634217,2024,7,"South Dakota State","Youngstown State",2024
 401645341,2024,7,"South Florida","Memphis",2024
@@ -4232,6 +4238,7 @@
 401628645,2024,6,"Cornell","UAlbany",2024
 401654472,2024,6,"Dartmouth","Pennsylvania",2024
 401638664,2024,6,"Davidson","Marist",2024
+401654509,2024,6,"Delaware State","Saint Francis",2024
 401654509,2024,6,"Delaware State","St. Francis (PA)",2024
 401654589,2024,6,"Duquesne","Long Island University",2024
 401632462,2024,6,"East Tennessee State","Chattanooga",2024
@@ -4291,6 +4298,7 @@
 401636891,2024,6,"TCU","Houston",2024
 401654539,2024,6,"Tennessee Tech","South Carolina State",2024
 401628383,2024,6,"Texas A&M","Missouri",2024
+401654567,2024,6,"Texas Southern","Virginia Lynchburg",2024
 401654567,2024,6,"Texas Southern","Virginia University Of Lynchburg",2024
 401638343,2024,6,"The Citadel","Furman",2024
 401644684,2024,6,"Toledo","Miami (OH)",2024
@@ -4320,6 +4328,7 @@
 401635560,2024,5,"Boston College","Western Kentucky",2024
 401643795,2024,5,"Bowling Green","Old Dominion",2024
 401644597,2024,5,"Brown","Harvard",2024
+401655659,2024,5,"Butler","Virginia Lynchburg",2024
 401655659,2024,5,"Butler","Virginia University Of Lynchburg",2024
 401628634,2024,5,"Campbell","Delaware State",2024
 401632107,2024,5,"Central Arkansas","Lamar",2024
@@ -4437,6 +4446,7 @@
 401654588,2024,4,"Duquesne","West Virginia Wesleyan",2024
 401654851,2024,4,"East Texas A&M","Sacramento State",2024
 401632078,2024,4,"Eastern Kentucky","Morehead State",2024
+401644737,2024,4,"Eastern Michigan","Saint Francis",2024
 401644737,2024,4,"Eastern Michigan","St. Francis (PA)",2024
 401628622,2024,4,"Elon","East Tennessee State",2024
 401628625,2024,4,"Florida International","Monmouth",2024
@@ -4535,6 +4545,7 @@
 401628618,2024,3,"Bryant","Holy Cross",2024
 401654611,2024,3,"Bucknell","Merrimack",2024
 401629041,2024,3,"Buffalo","Massachusetts",2024
+401655658,2024,3,"Butler","Hanover",2024
 401655658,2024,3,"Butler","Hanover College",2024
 401655622,2024,3,"Cal Poly","Western Oregon",2024
 401635541,2024,3,"California","San Diego State",2024
@@ -4600,6 +4611,7 @@
 401635548,2024,3,"Old Dominion","Virginia Tech",2024
 401628483,2024,3,"Oregon State","Oregon",2024
 401635547,2024,3,"Pittsburgh","West Virginia",2024
+401655666,2024,3,"Presbyterian","Virginia Lynchburg",2024
 401655666,2024,3,"Presbyterian","Virginia University Of Lynchburg",2024
 401628978,2024,3,"Purdue","Notre Dame",2024
 401628608,2024,3,"Rhode Island","Campbell",2024
@@ -4608,11 +4620,13 @@
 401655620,2024,3,"SE Louisiana","Eastern Washington",2024
 401655618,2024,3,"Sacramento State","Nicholls",2024
 401654633,2024,3,"Sacred Heart","Georgetown",2024
+401654574,2024,3,"Saint Francis","Central Connecticut",2024
 401641040,2024,3,"Sam Houston","Hawai'i",2024
 401636345,2024,3,"Samford","Alabama State",2024
 401641017,2024,3,"San José State","Kennesaw State",2024
 401643788,2024,3,"South Alabama","Northwestern State",2024
 401628359,2024,3,"South Carolina","LSU",2024
+401634214,2024,3,"South Dakota State","Augustana (SD)",2024
 401634214,2024,3,"South Dakota State","Augustana University (SD)",2024
 401634241,2024,3,"Southern Illinois","Incarnate Word",2024
 401643789,2024,3,"Southern Miss","South Florida",2024
@@ -4690,6 +4704,7 @@
 401636388,2024,2,"Jackson State","Lane College",2024
 401643777,2024,2,"James Madison","Gardner-Webb",2024
 401641016,2024,2,"Kennesaw State","Louisiana",2024
+401644732,2024,2,"Kent State","Saint Francis",2024
 401644732,2024,2,"Kent State","St Francis (PA)",2024
 401644732,2024,2,"Kent State","St. Francis (PA)",2024
 401628340,2024,2,"Kentucky","South Carolina",2024
@@ -4720,6 +4735,7 @@
 401634158,2024,2,"North Alabama","Illinois State",2024
 401635537,2024,2,"North Carolina","Charlotte",2024
 401628606,2024,2,"North Carolina A&T","Winston-Salem",2024
+401628606,2024,2,"North Carolina A&T","Winston-Salem State",2024
 401628595,2024,2,"North Carolina Central","Elon",2024
 401634198,2024,2,"North Dakota","Montana",2024
 401634207,2024,2,"North Dakota State","Tennessee State",2024
@@ -4742,6 +4758,7 @@
 401654605,2024,2,"Robert Morris","Edinboro University",2024
 401628471,2024,2,"Rutgers","Akron",2024
 401634765,2024,2,"SMU","BYU",2024
+401654632,2024,2,"Sacred Heart","Saint Anselm",2024
 401654632,2024,2,"Sacred Heart","St. Anselm",2024
 401673043,2024,2,"San Diego","Central Washington",2024
 401643709,2024,2,"San Diego State","Oregon State",2024
@@ -4820,6 +4837,7 @@
 401677099,2024,1,"Colorado","BYU",2024
 401634206,2024,1,"Colorado","North Dakota State",2024
 401677188,2024,1,"Colorado State","Miami (OH)",2024
+401654646,2024,1,"Dayton","Saint Francis",2024
 401654646,2024,1,"Dayton","St Francis (PA)",2024
 401654646,2024,1,"Dayton","St. Francis (PA)",2024
 401628579,2024,1,"Delaware","Bryant",2024
