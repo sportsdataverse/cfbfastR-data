@@ -114,6 +114,14 @@ test_that("week.R fetches the models before its parallel sessions and checks the
   expect_length(fetch, 1)
   expect_length(build, 1)
   expect_lt(fetch, build)
-  n <- function(p) lengths(regmatches(text[build], gregexpr(p, text[build], fixed = TRUE)))
-  expect_identical(n("check_cfb_models()"), n("cfbd_pbp_week(year"))
+  # Each function that scores a week, interactive or not, checks first.
+  scorers <- function(e) {
+    if (is.call(e) && identical(e[[1]], quote(`function`))) {
+      return(if ("cfbd_pbp_week" %in% all.names(e)) list(e))
+    }
+    if (is.call(e)) unlist(lapply(as.list(e), scorers), recursive = FALSE)
+  }
+  found <- scorers(week[[build]])
+  expect_length(found, 2)
+  for (f in found) expect_identical(f[[3]][[2]], quote(check_cfb_models()))
 })
