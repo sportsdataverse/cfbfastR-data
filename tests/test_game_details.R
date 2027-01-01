@@ -44,4 +44,33 @@ for (season in seasons) {
     had <- !is.na(old$season_type)
     expect_identical(out$season_type[had], old$season_type[had])
   })
+
+  test_that(paste(season, "a failed or short answer leaves the FBS games their details"), {
+    tries <- 0
+    down <- function(...) {
+      tries <<- tries + 1
+      stop("HTTP 503")
+    }
+    said <- capture_messages(got <- all_division_games(season, fbs, fetch = down, pause = 0))
+    expect_match(said[1:3], "HTTP 503", all = TRUE)
+    expect_match(said[4], "^::warning ::")
+    expect_identical(tries, 3)
+    expect_identical(got$game_id, fbs$game_id)
+
+    short <- function(...) every[every$game_id %in% fbs$game_id, ][1:5, ]
+    suppressMessages(got <- all_division_games(season, fbs, fetch = short, pause = 0))
+    expect_setequal(got$game_id, fbs$game_id)
+    expect_false(anyDuplicated(got$game_id) > 0)
+
+    # a full answer is used as it is, the season and both season types asked for
+    asked <- NULL
+    full <- function(...) {
+      asked <<- list(...)
+      every
+    }
+    expect_no_message(got <- all_division_games(season, fbs, fetch = full, pause = 0))
+    expect_identical(asked, list(season, season_type = "both", division = NULL))
+    expect_true(all(every$game_id %in% got$game_id) && all(fbs$game_id %in% got$game_id))
+    expect_false(anyDuplicated(got$game_id) > 0)
+  })
 }

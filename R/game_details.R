@@ -39,3 +39,28 @@ add_game_details <- function(plays, games) {
   }
   plays
 }
+
+# Every division's games of a season: `all`, asked for up to three times, and from `fbs` (the list
+# with an FBS team, which week.R has already) whatever `all` lacks. So a failed or short answer
+# costs the details of the other games until the next run, as it did before, not the build.
+all_division_games <- function(season, fbs, fetch = cfbfastR::cfbd_game_info, attempts = 3L, pause = 30) {
+  games <- NULL
+  for (i in seq_len(attempts)) {
+    games <- tryCatch(
+      as.data.frame(fetch(season, season_type = "both", division = NULL)),
+      error = function(e) {
+        message("Every division's games of ", season, " failed (try ", i, " of ", attempts, "): ", conditionMessage(e))
+        NULL
+      }
+    )
+    if (NROW(games) >= max(1L, NROW(fbs))) return(dplyr::bind_rows(games, missing_games(fbs, games)))
+    if (i < attempts) Sys.sleep(pause)
+  }
+  message("::warning ::CFBD's list of every division's games of ", season, " has ", NROW(games), " rows, the FBS list ", NROW(fbs))
+  dplyr::bind_rows(games, missing_games(fbs, games))
+}
+
+missing_games <- function(fbs, games) {
+  fbs <- as.data.frame(fbs)
+  if (NROW(games)) fbs[!(fbs$game_id %in% games$game_id), , drop = FALSE] else fbs
+}

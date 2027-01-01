@@ -45,7 +45,7 @@ cfbd_pbp_week <- purrr::insistently(
 
 # fetch_cfb_models() and check_cfb_models(): no build with the retired models
 source("R/cfb_models_guard.R")
-# add_game_details(): each play's venue, date, season type and teams
+# all_division_games(), add_game_details(): each play's venue, date, season type and teams
 source("R/game_details.R")
 
 
@@ -173,11 +173,7 @@ schedules <- schedules %>%
   )
 
 # `schedules` holds the games with an FBS team; the plays need every division's
-all_games <- cfbd_game_info(
-  year_vector[length(year_vector)],
-  season_type = "both",
-  division = NULL
-)
+all_games <- all_division_games(year_vector[length(year_vector)], schedules)
 pbp_df <- add_game_details(pbp_df, all_games)
 
 pbp_df <- pbp_df %>%
