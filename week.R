@@ -43,6 +43,10 @@ cfbd_pbp_week <- purrr::insistently(
 )
 
 
+# fetch_cfb_models() and check_cfb_models(): no build with the retired models
+source("R/cfb_models_guard.R")
+
+
 option_list <- list(
   make_option(
     c("-s", "--start_year"),
@@ -77,6 +81,8 @@ x <- week_year_split[[1]]$year
 y <- week_year_split[[1]]$week
 yr_epa_start_time <- proc.time()
 
+fetch_cfb_models()
+
 #possibly
 
 
@@ -89,6 +95,7 @@ if (interactive()) {
       .x = x,
       .y = y,
       function(.x, .y) {
+        check_cfb_models()
         pbp <- cfbd_pbp_week(
           year = .x,
           week = .y,
@@ -124,6 +131,7 @@ if (interactive()) {
       .x = x,
       .y = y,
       function(.x, .y) {
+        check_cfb_models()
         pbp <- cfbd_pbp_week(
           year = .x,
           week = .y,
