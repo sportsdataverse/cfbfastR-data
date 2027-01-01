@@ -45,6 +45,8 @@ cfbd_pbp_week <- purrr::insistently(
 
 # fetch_cfb_models() and check_cfb_models(): no build with the retired models
 source("R/cfb_models_guard.R")
+# all_division_games(), add_game_details(): each play's venue, date, season type and teams
+source("R/game_details.R")
 
 
 option_list <- list(
@@ -170,34 +172,9 @@ schedules <- schedules %>%
     Sys.time()
   )
 
-pbp_df <- pbp_df %>%
-  dplyr::left_join(
-    schedules %>%
-      dplyr::select(dplyr::any_of(c(
-        "game_id",
-        "season",
-        "week",
-        "venue_id",
-        "venue",
-        "neutral_site",
-        "conference_game",
-        "season_type",
-        "start_date",
-        "completed",
-        "home_team_id" = "home_id",
-        "home_team",
-        "home_team_division" = "home_division",
-        "home_team_conference" = "home_conference",
-        "home_team_pregame_elo" = "home_pregame_elo",
-        "away_team_id" = "away_id",
-        "away_team",
-        "away_team_division" = "away_division",
-        "away_team_conference" = "away_conference",
-        "away_team_pregame_elo" = "away_pregame_elo"
-      ))),
-    by = c("game_id", "season", "wk" = "week"),
-    suffix = c("", "_y")
-  )
+# `schedules` holds the games with an FBS team; the plays need every division's
+all_games <- all_division_games(year_vector[length(year_vector)], schedules)
+pbp_df <- add_game_details(pbp_df, all_games)
 
 pbp_df <- pbp_df %>%
   dplyr::rename(dplyr::any_of(c(
